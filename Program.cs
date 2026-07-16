@@ -8,7 +8,7 @@ class SortingProgram
 {
     static void BubbleSort()
     {
-        int[] Arr1 = [22,68,12,102,18,16];
+        int[] Arr1 = [3,5,10,1,8,2,4,6,9,7];
         for (int i = 0; i < Arr1.Length; i++)
         {
             for (int c = 0; c < Arr1.Length - 1; c++) 
